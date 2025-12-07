@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* Блок с меню и лого */
+
+.header {
+    width: 100%;
+    height: 80px;
+    position: relative;
+}
+
+.nav-block {
+    height: 80px;
+    width: 100%;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: fixed;
+}
+
+.nav {
+    width: 400px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu {
+    text-decoration: none;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-right: 50px;
+}
+
+.logo {
+    width: 60px;
+    padding-right: 40px;
+}
+
+.log-cap {
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 50px;
+    flex-wrap: wrap;
+}
+
+/* Блок с картинкой и текстом */
+
+.imgBlock {
+    width: 100%;
+    height: 300px;
+    background-color: #2A4067;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: aliceblue;
+    gap: 100px;
+}
+
+.imgBlock img {
+    width: 300px;
+    border-radius: 20px;
+}
+
+.text {
+    width: 500px;
+    line-height: 1.5;
+}
+
+/* Блок с карточками */
+
+.main-block-cards {
+    background-color: #2A4067;
+    width: 100%;
+    height: auto; 
+    margin-top: 15px;     
+}
+
+.main-block-cards h2 {
+    color: #ffffff;  
+    margin: 0;  
+    text-align: center;  
+    padding-top: 40px;
+    font-size: 28px;
+}
+
+.blockCards {
+    height: 400px;
+    background-color: #2A4067;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    height: 80%;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    border: black 3px solid;
+}
+
+.card h2 {
+    color: black;
+}
+
+.card p {
+    font-weight: bold;
+}
+
+.photo {
+    border-radius: 10px 10px 0 0;
+    width: 250px;
+    height: 180px;
+}
+
+/* Блок с формой */
+
+.blockForm {
+    height: 500px;
+    width: 100%;
+    background-color: #2A4067;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.form {
+    width: 300px;
+    height: 400px;
+    background-color: #D9D9D9;
+    margin: 100px 0px 100px 0;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    border: black 1px solid;
+}
+
+.name, .email, .tel {
+    width: 70%;
+    height: 30px;
+    margin: 50px 0 0 30px;
+    border-radius: 30px;
+    padding-left: 20px;
+}
+
+.formBlock-btn {
+    width: 200px;
+    height: 44px;
+    margin: 50px 0 0 50px;
+    border-radius: 10px;
+    color: #D9D9D9;
+    background: linear-gradient(180deg, rgb(0, 0, 0), rgb(81, 81, 81));
+
+}
+
+/* Подвал */
+
+footer {
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer p {
+    color: #fff;
+}
+
+/*  ================================= Медиа запросы =========================*/
+
+/* ======================== Для планшета ==================== */
+
+@media screen and (min-width: 621px) and (max-width: 1140px) {
+
+    /* Блок с меню и лого */
+
+    .log-cap {
+        width: 300px;
+        margin-left: 20px;
+    }
+
+    .logo {
+        width: 60px;
+        padding-right: 10px;
+    }
+
+    .nav {
+        width: 260px;
+    }
+    
+    .nav-menu {
+        padding-right: 30px;
+    }
+
+    .nav-menu:last-child {
+        padding-right: 0px;
+    } 
+
+    /* Блок с картинкой и текстом */
+
+    .imgBlock {
+        gap: 0px;
+    }
+
+    .imgBlock img {
+        width: 250px;
+        border-radius: 20px;
+        margin-left: 20px;
+    }
+
+    .text {
+        width: 330px;
+        height: 270px;
+        line-height: 1.5;
+        margin: 20px 10px 20px 20px;
+    }
+
+    /* Блок с карточками */
+
+    .blockCards {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .card {
+        width: 250px;
+        margin-top: 40px;
+    }
+
+    /* Подвал */
+
+    footer {
+        height: 80px;
+    }
+
+}
+
+/* ======================== Для телефона ====================== */
+
+@media screen and (min-width: 0px) and (max-width: 620px) {
+
+    /* Блок с меню и лого */
+
+    .nav-block {
+        height: auto;
+        flex-direction: column;
+        padding-bottom: 30px;
+    }
+
+    .log-cap {
+        width: 300px;
+        margin-left: 20px;
+    }
+
+    .logo {
+        width: 60px;
+        padding-right: 10px;
+    }
+
+    .nav {
+        width: 260px;
+        flex-direction: column;
+    }
+    
+    .nav-menu {
+        padding-right: 0;
+        padding-bottom: 10px;
+        font-size: 20px;
+    }
+
+    /* Блок с картинкой и текстом */
+
+    .imgBlock {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 0;
+    }
+
+    .imgBlock img {
+        margin-top: 40px;
+    }
+
+    .text {
+        margin: 40px;
+    }
+
+    /* Блок с карточками */
+
+    .blockCards {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .card {
+        width: 250px;
+        margin-top: 40px;
+    }
+
+    /* Блок с формой */
+
+    .blockForm {
+        height: 350px;
+    }
+
+    .form {
+        width: 270px;
+        height: 300px;
+    }
+
+    .name, .email, .tel {
+        width: 60%;
+        margin: 30px 0 0 40px;
+    }
+
+
+    .formBlock-btn {
+        width: 150px;
+        margin: 30px 0 0 60px;
+    }
+
+
+    /* Подвал */
+
+    footer {
+        height: 80px;
+    }
+}

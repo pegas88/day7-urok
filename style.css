@@ -294,6 +294,7 @@ footer p {
         flex-wrap: wrap;
         height: auto;
         gap: 0;
+        margin-top: 87px;
     }
 
     .imgBlock img {
@@ -343,5 +344,7 @@ footer p {
 
     footer {
         height: 80px;
+        margin-top: 0;
     }
+
 }
